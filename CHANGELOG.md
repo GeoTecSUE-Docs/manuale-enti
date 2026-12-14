@@ -6,6 +6,11 @@ permalink: /changelog/
 
 # Changelog - Manuale Enti GeoTecSUE
 
+## [1.6] - 14/12/2026
+
+### Modifiche
+- Notifiche preliminari: dalla sezione **Notifica preliminare e Sequoia** tolto il riferimento al **Collegamento pratiche Sequoia su SUE**, che riguarda solo l'importazione delle pratiche pregresse e non ha alcun legame con le notifiche preliminari
+
 ## [1.5] - 02/11/2026
 
 ### Modifiche
